@@ -1,0 +1,7 @@
+$EMBED:'music.mp3','music'
+$EMBED:'rifle.wav','rifle'
+$EMBED:'explosion.wav','explosion'
+$EMBED:'engine.wav','engine'
+$EMBED:'gearbox.wav','gearbox'
+$EMBED:'laser_hit.wav','laserhit'
+$EMBED:'pickup.wav','pickup'
